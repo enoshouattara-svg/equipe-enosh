@@ -1,0 +1,14 @@
+{
+  "name": "equipe-enosh",
+  "owner": {
+    "name": "enoshouattara-svg",
+    "url": "https://github.com/enoshouattara-svg"
+  },
+  "plugins": [
+    {
+      "name": "equipe-enosh",
+      "source": "./",
+      "description": "9 agents IA spécialisés pour construire des applis et des sites : back-end, front-end, design, pentest, tests, sécurité, supervision, professeur et publicité."
+    }
+  ]
+}

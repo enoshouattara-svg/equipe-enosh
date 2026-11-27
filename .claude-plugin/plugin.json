@@ -1,0 +1,13 @@
+{
+  "name": "equipe-enosh",
+  "version": "1.0.0",
+  "description": "9 agents IA spécialisés pour construire des applis et des sites : back-end, front-end, design, pentest, tests, sécurité, supervision, professeur et publicité.",
+  "author": {
+    "name": "enoshouattara-svg",
+    "url": "https://github.com/enoshouattara-svg"
+  },
+  "homepage": "https://github.com/enoshouattara-svg/equipe-enosh",
+  "repository": "https://github.com/enoshouattara-svg/equipe-enosh",
+  "license": "MIT",
+  "keywords": ["agents", "subagents", "claude-code", "codex", "opencode", "pentest", "fullstack", "french"]
+}
